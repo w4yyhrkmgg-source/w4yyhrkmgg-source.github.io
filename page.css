@@ -1,0 +1,28 @@
+/* Privacy and support: calm reading pages under the jungle canopy. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121512);--ink:light-dark(#16181a,#e9ece8);--soft:light-dark(#4a5250,#b3bbb6);--rule:light-dark(#dfe3df,#2c332e);--cell:light-dark(#f5f7f4,#1a1f1b)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+.px{image-rendering:pixelated;display:block;max-width:100%;height:auto}
+header{background:url(img/grass.png) 0 100%/32px 48px repeat-x,url(img/far_jungle.png) 0 0/768px,linear-gradient(#1e5a4a,#3f8a6a);image-rendering:pixelated;padding:32px 20px 76px}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px}
+header h1{margin:0}
+.wrap{max-width:760px;margin:0 auto}
+main{padding:40px 20px 56px}
+h2{font-size:22px;line-height:1.25;margin:40px 0 10px}
+p,li{max-width:68ch}
+ul{padding-left:1.2em}
+li{margin:6px 0}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible{outline:3px solid #2a8a4a;outline-offset:3px}
+.lead{font-size:18px;margin-top:0}
+.meta{color:var(--soft);font-size:15px}
+.scroll{overflow-x:auto;margin:20px 0 8px;border:1px solid var(--rule)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--rule)}
+th{background:var(--cell)}
+tr:last-child td{border-bottom:0}
+footer{border-top:1px solid var(--rule);padding:24px 20px 36px;text-align:center;font-size:15px;color:var(--soft)}
+footer p{margin:0 auto}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 24px;margin-bottom:10px}
+nav a{padding:6px 0}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack tr:last-child{border-bottom:0}.stack td{display:grid;grid-template-columns:7em minmax(0,1fr);gap:8px;border:0;padding:6px 14px}.stack td::before{content:attr(data-l);font-weight:600}}
