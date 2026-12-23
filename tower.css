@@ -14,6 +14,7 @@ a:focus-visible{outline:4px solid var(--gold);outline-offset:4px}
 .tag img{width:min(560px,84vw)}
 .note{max-width:34ch}
 .btn{display:inline-block;padding:8px 20px 14px;border:16px solid transparent;border-image:url(img/btn_green.png) 4 fill/16px;image-rendering:pixelated;font-size:21px;font-weight:800;line-height:1.2;color:#fff;text-decoration:none;text-shadow:0 2px 0 #14401c;margin:4px 0}
+.stores{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 20px}
 .btn:hover{filter:brightness(1.08)}
 .btn:active{border-image-source:url(img/btn_green_pressed.png);padding:12px 20px 10px}
 .row{display:flex;align-items:center;justify-content:space-between;gap:48px;max-width:920px;margin:0 auto}
